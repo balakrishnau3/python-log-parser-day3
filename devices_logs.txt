@@ -1,0 +1,195 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+balubunny@Balakrishnas-MacBook-Air ~ % 
+balubunny@Balakrishnas-MacBook-Air ~ % clear
+
+balubunny@Balakrishnas-MacBook-Air ~ % pwd
+/Users/balubunny
+balubunny@Balakrishnas-MacBook-Air ~ % cd Desktop 
+balubunny@Balakrishnas-MacBook-Air Desktop % l
+zsh: command not found: l
+balubunny@Balakrishnas-MacBook-Air Desktop % ll
+zsh: command not found: ll
+balubunny@Balakrishnas-MacBook-Air Desktop % ls
+Eclipse_java
+Perl
+Screenshot 2025-07-12 at 1.30.55 PM.png
+balubunny@Balakrishnas-MacBook-Air Desktop % cd Perl 
+balubunny@Balakrishnas-MacBook-Air Perl % ls
+balubunny@Balakrishnas-MacBook-Air Perl % ls
+balubunny@Balakrishnas-MacBook-Air Perl % perl he
+balubunny@Balakrishnas-MacBook-Air Perl % ls
+hello.pl
+balubunny@Balakrishnas-MacBook-Air Perl % perl hello.pl 
+Hello, Perl%                                                                    balubunny@Balakrishnas-MacBook-Air Perl % perl hello.pl
+Hello, Perl
+balubunny@Balakrishnas-MacBook-Air Perl % ./hello.pl
+zsh: permission denied: ./hello.pl
+balubunny@Balakrishnas-MacBook-Air Perl % 
+  [Restored 8 Aug 2025 at 2:14:18 AM]
+Last login: Fri Aug  8 02:14:13 on console
+Restored session: Fri Aug  8 00:37:10 IST 2025
+balubunny@Balakrishnas-MacBook-Air Perl % 
+  [Restored 8 Aug 2025 at 12:26:12 PM]
+Last login: Fri Aug  8 12:26:09 on console
+balubunny@Balakrishnas-MacBook-Air Perl % clear
+
+
+
+
+
+
+
+
+
+
+
+balubunny@Balakrishnas-MacBook-Air Perl % pwd
+/Users/balubunny/Desktop/Perl
+balubunny@Balakrishnas-MacBook-Air Perl % cd ..
+balubunny@Balakrishnas-MacBook-Air Desktop % l
+zsh: command not found: l
+balubunny@Balakrishnas-MacBook-Air Desktop % ls
+Eclipse_java					Perl						Screenshot 2025-07-12 at 1.30.55 PM.png		Screenshot 2025-08-10 at 8.40.33 PM.png
+balubunny@Balakrishnas-MacBook-Air Desktop % mkdir Python
+balubunny@Balakrishnas-MacBook-Air Desktop % cd Python 
+balubunny@Balakrishnas-MacBook-Air Python % ll
+zsh: command not found: ll
+balubunny@Balakrishnas-MacBook-Air Python % ls
+balubunny@Balakrishnas-MacBook-Air Python % nano device_logs.txt
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  UW PICO 5.09                                                                                File: device_logs.txt                                                                                 Modified  
+
+PCIe Link speed detected : 16 GT/s
+USB speed detected : 10  GT/s
+UFS speed detected as : 5 GT/s
+Unkwon devices connected
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+File Name to write : device_logs.txt                                                                                                                                                                          
+^G Get Help                       ^T  To Files                                                                                                                                                              
+^C Cancel                         TAB Complete                                                                                                                                                              

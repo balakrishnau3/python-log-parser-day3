@@ -1,0 +1,4 @@
+PCIe Link speed detected : 16 GT/s
+USB speed detected : 10  GT/s
+UFS speed detected as : 5 GT/s
+Unkwon devices connected
