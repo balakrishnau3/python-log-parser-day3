@@ -1,0 +1,4 @@
+Protocol,Speed_Gbps,Pass_Count
+PCIe,8.0,120
+USB3,5.0,86
+UFS,21.2,103
